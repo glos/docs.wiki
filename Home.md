@@ -2,9 +2,9 @@
 
   * [[Ingested|Dictionary_Ingested]]
 
-** [Gathered on-the-fly (NDBC, etc.)|Dictionary_on_the_fly]
+  * [[Gathered on-the-fly (NDBC, etc.)|Dictionary_on_the_fly]]
 
-** [Other|Dictionary_other]
+  * [[Other|Dictionary_other]]
 
 
 ◾Data sources
