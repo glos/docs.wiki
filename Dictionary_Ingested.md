@@ -2,7 +2,7 @@
 
 Ingested data are datasets in the GLOS DMAC that are processed and stored indefinitely for user access. There are three types of ingested GLOS DMAC data:
 
-* [[Near-realtime sensor data|Sensors]]
+* [[Near-realtime sensor data|#Sensors]]
 
 * [[NOAA-GLERL model forecast data|GLERL]]
 
