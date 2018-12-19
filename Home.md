@@ -1,3 +1,7 @@
+# DMAC Documentation
+
+This is the TOC for the GLOS Documentation wiki. Note that there is a [[Frequently(?) Asked Questions|F?AQ]]
+
 * [[Dictionary for Data presented in DMAC|Dictionary_Overview]]
 
   * [[Ingested|Dictionary_Ingested]]
@@ -6,30 +10,7 @@
 
   * [[Other|Dictionary_other]]
 
-
-◾Data sources
-
-
-◾Types 
-
-
-◾Formats 
-
-
-◾Physical locations 
-
-
-◾Data provider
-
-
-
-
-
-
-◦Orphaned/special purpose
-
-
-•IOOS RICE-ready Data Inventory
+* IOOS RICE-ready Data Inventory
 
 
 •DMAC Schematic and Narrative - depiction and description of data flow
