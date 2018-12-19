@@ -1,6 +1,9 @@
 * [Dictionary for Data presented in DMAC|Dictionary_Overview]
+
 ** [Ingested|Dictionary_Ingested]
+
 ** [Gathered on-the-fly (NDBC, etc.)|Dictionary_on_the_fly]
+
 ** [Other|Dictionary_other]
 
 
