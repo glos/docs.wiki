@@ -1,6 +1,6 @@
 # DMAC Documentation
 
-This is the TOC for the GLOS Documentation wiki. Note that there is a [[Frequently(?) Asked Questions|F?AQ]]
+This is the TOC for the GLOS Documentation wiki. Note that there is a [[Frequently(?) Asked Questions|F?AQ]] page that is based on Tad's 12/2019 request ...
 
 * [[Dictionary for Data presented in DMAC|Dictionary_Overview]]
 
